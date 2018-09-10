@@ -4,7 +4,6 @@
 
 | | |
 | --- | --- |
- | [« Documentation Home](alicloud_«_documentation_home) | [Alicloud Provider](alicloud_alicloud_provider) |
  | [**Data Sources**](alicloud_data_sources) | [ECS Resources](alicloud_ecs_resources) |
  | [SLB Resources](alicloud_slb_resources) | [VPC Resources](alicloud_vpc_resources) |
  | [VPN Gateway Resources](alicloud_vpn_gateway_resources) | [CEN Resources](alicloud_cen_resources) |
