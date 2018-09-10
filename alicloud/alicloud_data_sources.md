@@ -1,0 +1,23 @@
+[alicloud](alicloud)
+# Data Sources
+
+| | |
+| --- | --- |
+ | [alicloud_account](https://www.terraform.io/docs/providers/alicloud/d/account.html) | [alicloud_regions](https://www.terraform.io/docs/providers/alicloud/d/regions.html) |
+ | [alicloud_instance_types](https://www.terraform.io/docs/providers/alicloud/d/instance_types.html) | [alicloud_images](https://www.terraform.io/docs/providers/alicloud/d/images.html) |
+ | [alicloud_zones](https://www.terraform.io/docs/providers/alicloud/d/zones.html) | [alicloud_key_pairs](https://www.terraform.io/docs/providers/alicloud/d/key_pairs.html) |
+ | [alicloud_kms_keys](https://www.terraform.io/docs/providers/alicloud/d/kms_keys.html) | [alicloud_instances](https://www.terraform.io/docs/providers/alicloud/d/instances.html) |
+ | [alicloud_vpcs](https://www.terraform.io/docs/providers/alicloud/d/vpcs.html) | [alicloud_vswitches](https://www.terraform.io/docs/providers/alicloud/d/vswitches.html) |
+ | [alicloud_router_interfaces](https://www.terraform.io/docs/providers/alicloud/d/router_interfaces.html) | [alicloud_eips](https://www.terraform.io/docs/providers/alicloud/d/eips.html) |
+ | [alicloud_security_groups](https://www.terraform.io/docs/providers/alicloud/d/security_groups.html) | [alicloud_security_group_rules](https://www.terraform.io/docs/providers/alicloud/d/security_group_rules.html) |
+ | [alicloud_slbs](https://www.terraform.io/docs/providers/alicloud/d/slbs.html) | [alicloud_slb_attachments](https://www.terraform.io/docs/providers/alicloud/d/slb_attachments.html) |
+ | [alicloud_slb_listeners](https://www.terraform.io/docs/providers/alicloud/d/slb_listeners.html) | [alicloud_slb_rules](https://www.terraform.io/docs/providers/alicloud/d/slb_rules.html) |
+ | [alicloud_slb_server_groups](https://www.terraform.io/docs/providers/alicloud/d/slb_server_groups.html) | [alicloud_db_instances](https://www.terraform.io/docs/providers/alicloud/d/db_instances.html) |
+ | [alicloud_kvstore_instances](https://www.terraform.io/docs/providers/alicloud/d/kvstore_instances.html) | [alicloud_mongo_instances](https://www.terraform.io/docs/providers/alicloud/d/mongo_instances.html) |
+ | [alicloud_dns_domain_groups](https://www.terraform.io/docs/providers/alicloud/d/dns_domain_groups.html) | [alicloud_dns_domain_records](https://www.terraform.io/docs/providers/alicloud/d/dns_domain_records.html) |
+ | [alicloud_dns_groups](https://www.terraform.io/docs/providers/alicloud/d/dns_groups.html) | [alicloud_dns_records](https://www.terraform.io/docs/providers/alicloud/d/dns_records.html) |
+ | [alicloud_dns_domains](https://www.terraform.io/docs/providers/alicloud/d/dns_domains.html) | [alicloud_ram_account_aliases](https://www.terraform.io/docs/providers/alicloud/d/ram_account_aliases.html) |
+ | [alicloud_ram_account_alias](https://www.terraform.io/docs/providers/alicloud/d/ram_alias.html) | [alicloud_ram_groups](https://www.terraform.io/docs/providers/alicloud/d/ram_groups.html) |
+ | [alicloud_ram_policies](https://www.terraform.io/docs/providers/alicloud/d/ram_policies.html) | [alicloud_ram_roles](https://www.terraform.io/docs/providers/alicloud/d/ram_roles.html) |
+ | [alicloud_ram_users](https://www.terraform.io/docs/providers/alicloud/d/ram_users.html) | [alicloud_pvtz_zones](https://www.terraform.io/docs/providers/alicloud/d/pvtz_zones.html) |
+ | [alicloud_pvtz_zone_records](https://www.terraform.io/docs/providers/alicloud/d/pvtz_zone_records.html)
