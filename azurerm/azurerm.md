@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
  | [Azure Provider](azurerm_azure_provider) | [Upcoming Community Events](azurerm_upcoming_community_events) |
- | [Data Sources](azurerm_data_sources) | [Base Resources](azurerm_base_resources) |
+ | [**Data Sources**](azurerm_data_sources) | [Base Resources](azurerm_base_resources) |
  | [App Service (Web Apps) Resources](azurerm_app_service_(web_apps)_resources) | [Authorization Resources](azurerm_authorization_resources) |
  | [Azure Active Directory Resources](azurerm_azure_active_directory_resources) | [Automation Resources](azurerm_automation_resources) |
  | [Application Insights Resources](azurerm_application_insights_resources) | [CDN Resources](azurerm_cdn_resources) |

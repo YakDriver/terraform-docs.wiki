@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
- | [Guides](aws_guides) | [Data Sources](aws_data_sources) |
+ | [Guides](aws_guides) | [**Data Sources**](aws_data_sources) |
  | [ACM Resources](aws_acm_resources) | [ACM PCA Resources](aws_acm_pca_resources) |
  | [API Gateway Resources](aws_api_gateway_resources) | [App Autoscaling Resources](aws_app_autoscaling_resources) |
  | [AppSync Resources](aws_appsync_resources) | [Athena Resources](aws_athena_resources) |
@@ -17,7 +17,7 @@
  | [Config Resources](aws_config_resources) | [Database Migration Service](aws_database_migration_service) |
  | [Device Farm Resources](aws_device_farm_resources) | [Directory Service Resources](aws_directory_service_resources) |
  | [Direct Connect Resources](aws_direct_connect_resources) | [DynamoDB Resources](aws_dynamodb_resources) |
- | [DynamoDB Accelerator Resources](aws_dynamodb_accelerator_resources) | [EC2 Resources](aws_ec2_resources) |
+ | [DynamoDB Accelerator Resources](aws_dynamodb_accelerator_resources) | [**EC2 Resources**](aws_ec2_resources) |
  | [Load Balancing Resources](aws_load_balancing_resources) | [ECS Resources](aws_ecs_resources) |
  | [EFS Resources](aws_efs_resources) | [EKS Resources](aws_eks_resources) |
  | [ElastiCache Resources](aws_elasticache_resources) | [Elastic Beanstalk Resources](aws_elastic_beanstalk_resources) |

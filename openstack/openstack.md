@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
- | [OpenStack Provider](openstack_openstack_provider) | [Data Sources](openstack_data_sources) |
+ | [OpenStack Provider](openstack_openstack_provider) | [**Data Sources**](openstack_data_sources) |
  | [Block Storage Resources](openstack_block_storage_resources) | [Compute Resources](openstack_compute_resources) |
  | [Container Infra Resources](openstack_container_infra_resources) | [Database Resources](openstack_database_resources) |
  | [DNS Resources](openstack_dns_resources) | [Identity Resources](openstack_identity_resources) |
