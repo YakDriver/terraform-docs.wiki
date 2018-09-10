@@ -1,6 +1,6 @@
-[aws](aws.md)
+[aws](aws)
 # Service Catalog Resources
 
-| | | |
-| --- | --- | --- |
+| | |
+| --- | --- |
  | [aws_servicecatalog_portfolio](https://www.terraform.io/docs/providers/aws/r/servicecatalog_portfolio.html)

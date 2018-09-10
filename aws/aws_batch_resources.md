@@ -1,6 +1,7 @@
-[aws](aws.md)
+[aws](aws)
 # Batch Resources
 
-| | | |
-| --- | --- | --- |
- | [aws_batch_compute_environment](https://www.terraform.io/docs/providers/aws/r/batch_compute_environment.html) | [aws_batch_job_definition](https://www.terraform.io/docs/providers/aws/r/batch_job_definition.html) | [aws_batch_job_queue](https://www.terraform.io/docs/providers/aws/r/batch_job_queue.html) |
+| | |
+| --- | --- |
+ | [aws_batch_compute_environment](https://www.terraform.io/docs/providers/aws/r/batch_compute_environment.html) | [aws_batch_job_definition](https://www.terraform.io/docs/providers/aws/r/batch_job_definition.html) |
+ | [aws_batch_job_queue](https://www.terraform.io/docs/providers/aws/r/batch_job_queue.html)

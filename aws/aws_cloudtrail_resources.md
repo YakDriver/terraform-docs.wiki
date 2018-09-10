@@ -1,6 +1,6 @@
-[aws](aws.md)
+[aws](aws)
 # CloudTrail Resources
 
-| | | |
-| --- | --- | --- |
+| | |
+| --- | --- |
  | [aws_cloudtrail](https://www.terraform.io/docs/providers/aws/r/cloudtrail.html)

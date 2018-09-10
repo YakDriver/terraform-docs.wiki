@@ -1,6 +1,6 @@
-[aws](aws.md)
+[aws](aws)
 # CloudFormation Resources
 
-| | | |
-| --- | --- | --- |
+| | |
+| --- | --- |
  | [aws_cloudformation_stack](https://www.terraform.io/docs/providers/aws/r/cloudformation_stack.html)

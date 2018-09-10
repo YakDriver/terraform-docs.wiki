@@ -1,6 +1,6 @@
-[aws](aws.md)
+[aws](aws)
 # CodePipeline Resources
 
-| | | |
-| --- | --- | --- |
+| | |
+| --- | --- |
  | [aws_codepipeline](https://www.terraform.io/docs/providers/aws/r/codepipeline.html)
