@@ -1,4 +1,4 @@
-Welcome to Terraform documentation that's easier to see and click through.
+Welcome to Terraform documentation that's easier to see and click through. 👉**Always up-to-date.**👈 
 
 # Terraform Documentation
 
