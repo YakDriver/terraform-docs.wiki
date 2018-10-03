@@ -1,6 +1,6 @@
 Welcome to Terraform documentation that's easier to see and click through.
 
-👉**Always up-to-date.**👈 
+👉**Always up-to-date.**👈 [Färdväg Wiki](https://github.com/YakDriver/fardvag/wiki)
 
 # Terraform Documentation
 
