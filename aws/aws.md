@@ -31,13 +31,13 @@
  | [Lightsail Resources](aws_lightsail_resources) | [Macie Resources](aws_macie_resources) |
  | [MQ Resources](aws_mq_resources) | [MediaStore Resources](aws_mediastore_resources) |
  | [OpsWorks Resources](aws_opsworks_resources) | [Organizations Resources](aws_organizations_resources) |
- | [RDS Resources](aws_rds_resources) | [Neptune Resources](aws_neptune_resources) |
- | [Redshift Resources](aws_redshift_resources) | [WAF Resources](aws_waf_resources) |
- | [WAF Regional Resources](aws_waf_regional_resources) | [Route53 Resources](aws_route53_resources) |
- | [S3 Resources](aws_s3_resources) | [Secrets Manager Resources](aws_secrets_manager_resources) |
- | [SES Resources](aws_ses_resources) | [Service Catalog Resources](aws_service_catalog_resources) |
- | [Service Discovery Resources](aws_service_discovery_resources) | [Step Function Resources](aws_step_function_resources) |
- | [SimpleDB Resources](aws_simpledb_resources) | [SNS Resources](aws_sns_resources) |
- | [SSM Resources](aws_ssm_resources) | [SQS Resources](aws_sqs_resources) |
- | [Storage Gateway Resources](aws_storage_gateway_resources) | [SWF Resources](aws_swf_resources) |
- | [VPC Resources](aws_vpc_resources)
+ | [Pinpoint Resources](aws_pinpoint_resources) | [RDS Resources](aws_rds_resources) |
+ | [Neptune Resources](aws_neptune_resources) | [Redshift Resources](aws_redshift_resources) |
+ | [WAF Resources](aws_waf_resources) | [WAF Regional Resources](aws_waf_regional_resources) |
+ | [Route53 Resources](aws_route53_resources) | [S3 Resources](aws_s3_resources) |
+ | [Secrets Manager Resources](aws_secrets_manager_resources) | [SES Resources](aws_ses_resources) |
+ | [Service Catalog Resources](aws_service_catalog_resources) | [Service Discovery Resources](aws_service_discovery_resources) |
+ | [Step Function Resources](aws_step_function_resources) | [SimpleDB Resources](aws_simpledb_resources) |
+ | [SNS Resources](aws_sns_resources) | [SSM Resources](aws_ssm_resources) |
+ | [SQS Resources](aws_sqs_resources) | [Storage Gateway Resources](aws_storage_gateway_resources) |
+ | [SWF Resources](aws_swf_resources) | [VPC Resources](aws_vpc_resources) |
