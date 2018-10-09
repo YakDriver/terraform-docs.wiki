@@ -14,3 +14,4 @@
  | [Log Service Resources](alicloud_log_service_resources) | [RAM Resources](alicloud_ram_resources) |
  | [CDN Resources](alicloud_cdn_resources) | [KMS Resources](alicloud_kms_resources) |
  | [Table Store Resources](alicloud_table_store_resources) | [Private Zone Resources](alicloud_private_zone_resources) |
+ | [MNS  Resources](alicloud_mns__resources)
