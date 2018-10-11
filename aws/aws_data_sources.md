@@ -41,21 +41,22 @@
  | [aws_lambda_invocation](https://www.terraform.io/docs/providers/aws/d/lambda_invocation.html) | [aws_nat_gateway](https://www.terraform.io/docs/providers/aws/d/nat_gateway.html) |
  | [aws_network_acls](https://www.terraform.io/docs/providers/aws/d/network_acls.html) | [aws_network_interface](https://www.terraform.io/docs/providers/aws/d/network_interface.html) |
  | [aws_network_interfaces](https://www.terraform.io/docs/providers/aws/d/network_interfaces.html) | [aws_lambda_function](https://www.terraform.io/docs/providers/aws/d/lambda_function.html) |
- | [aws_launch_configuration](https://www.terraform.io/docs/providers/aws/d/launch_configuration.html) | [aws_lb](https://www.terraform.io/docs/providers/aws/d/lb.html) |
- | [aws_lb_listener](https://www.terraform.io/docs/providers/aws/d/lb_listener.html) | [aws_lb_target_group](https://www.terraform.io/docs/providers/aws/d/lb_target_group.html) |
- | [aws_mq_broker](https://www.terraform.io/docs/providers/aws/d/mq_broker.html) | [aws_partition](https://www.terraform.io/docs/providers/aws/d/partition.html) |
- | [aws_prefix_list](https://www.terraform.io/docs/providers/aws/d/prefix_list.html) | [aws_pricing_product](https://www.terraform.io/docs/providers/aws/d/pricing_product.html) |
- | [aws_rds_cluster](https://www.terraform.io/docs/providers/aws/d/rds_cluster.html) | [aws_redshift_cluster](https://www.terraform.io/docs/providers/aws/d/redshift_cluster.html) |
- | [aws_redshift_service_account](https://www.terraform.io/docs/providers/aws/d/redshift_service_account.html) | [aws_region](https://www.terraform.io/docs/providers/aws/d/region.html) |
- | [aws_route53_zone](https://www.terraform.io/docs/providers/aws/d/route53_zone.html) | [aws_route_table](https://www.terraform.io/docs/providers/aws/d/route_table.html) |
- | [aws_route_tables](https://www.terraform.io/docs/providers/aws/d/route_tables.html) | [aws_route](https://www.terraform.io/docs/providers/aws/d/route.html) |
- | [aws_s3_bucket](https://www.terraform.io/docs/providers/aws/d/s3_bucket.html) | [aws_s3_bucket_object](https://www.terraform.io/docs/providers/aws/d/s3_bucket_object.html) |
- | [aws_secretsmanager_secret](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret.html) | [aws_secretsmanager_secret_version](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret_version.html) |
- | [aws_security_group](https://www.terraform.io/docs/providers/aws/d/security_group.html) | [aws_security_groups](https://www.terraform.io/docs/providers/aws/d/security_groups.html) |
- | [aws_sqs_queue](https://www.terraform.io/docs/providers/aws/d/sqs_queue.html) | [aws_sns_topic](https://www.terraform.io/docs/providers/aws/d/sns_topic.html) |
- | [aws_ssm_parameter](https://www.terraform.io/docs/providers/aws/d/ssm_parameter.html) | [aws_storagegateway_local_disk](https://www.terraform.io/docs/providers/aws/d/storagegateway_local_disk.html) |
- | [aws_subnet](https://www.terraform.io/docs/providers/aws/d/subnet.html) | [aws_subnet_ids](https://www.terraform.io/docs/providers/aws/d/subnet_ids.html) |
- | [aws_vpcs](https://www.terraform.io/docs/providers/aws/d/vpcs.html) | [aws_vpc](https://www.terraform.io/docs/providers/aws/d/vpc.html) |
- | [aws_vpc_dhcp_options](https://www.terraform.io/docs/providers/aws/d/vpc_dhcp_options.html) | [aws_vpc_endpoint](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint.html) |
- | [aws_vpc_endpoint_service](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint_service.html) | [aws_vpc_peering_connection](https://www.terraform.io/docs/providers/aws/d/vpc_peering_connection.html) |
- | [aws_vpn_gateway](https://www.terraform.io/docs/providers/aws/d/vpn_gateway.html)
+ | [aws_launch_configuration](https://www.terraform.io/docs/providers/aws/d/launch_configuration.html) | [aws_launch_template](https://www.terraform.io/docs/providers/aws/d/launch_template.html) |
+ | [aws_lb](https://www.terraform.io/docs/providers/aws/d/lb.html) | [aws_lb_listener](https://www.terraform.io/docs/providers/aws/d/lb_listener.html) |
+ | [aws_lb_target_group](https://www.terraform.io/docs/providers/aws/d/lb_target_group.html) | [aws_mq_broker](https://www.terraform.io/docs/providers/aws/d/mq_broker.html) |
+ | [aws_partition](https://www.terraform.io/docs/providers/aws/d/partition.html) | [aws_prefix_list](https://www.terraform.io/docs/providers/aws/d/prefix_list.html) |
+ | [aws_pricing_product](https://www.terraform.io/docs/providers/aws/d/pricing_product.html) | [aws_rds_cluster](https://www.terraform.io/docs/providers/aws/d/rds_cluster.html) |
+ | [aws_redshift_cluster](https://www.terraform.io/docs/providers/aws/d/redshift_cluster.html) | [aws_redshift_service_account](https://www.terraform.io/docs/providers/aws/d/redshift_service_account.html) |
+ | [aws_region](https://www.terraform.io/docs/providers/aws/d/region.html) | [aws_route53_zone](https://www.terraform.io/docs/providers/aws/d/route53_zone.html) |
+ | [aws_route_table](https://www.terraform.io/docs/providers/aws/d/route_table.html) | [aws_route_tables](https://www.terraform.io/docs/providers/aws/d/route_tables.html) |
+ | [aws_route](https://www.terraform.io/docs/providers/aws/d/route.html) | [aws_s3_bucket](https://www.terraform.io/docs/providers/aws/d/s3_bucket.html) |
+ | [aws_s3_bucket_object](https://www.terraform.io/docs/providers/aws/d/s3_bucket_object.html) | [aws_secretsmanager_secret](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret.html) |
+ | [aws_secretsmanager_secret_version](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret_version.html) | [aws_security_group](https://www.terraform.io/docs/providers/aws/d/security_group.html) |
+ | [aws_security_groups](https://www.terraform.io/docs/providers/aws/d/security_groups.html) | [aws_sqs_queue](https://www.terraform.io/docs/providers/aws/d/sqs_queue.html) |
+ | [aws_sns_topic](https://www.terraform.io/docs/providers/aws/d/sns_topic.html) | [aws_ssm_parameter](https://www.terraform.io/docs/providers/aws/d/ssm_parameter.html) |
+ | [aws_storagegateway_local_disk](https://www.terraform.io/docs/providers/aws/d/storagegateway_local_disk.html) | [aws_subnet](https://www.terraform.io/docs/providers/aws/d/subnet.html) |
+ | [aws_subnet_ids](https://www.terraform.io/docs/providers/aws/d/subnet_ids.html) | [aws_vpcs](https://www.terraform.io/docs/providers/aws/d/vpcs.html) |
+ | [aws_vpc](https://www.terraform.io/docs/providers/aws/d/vpc.html) | [aws_vpc_dhcp_options](https://www.terraform.io/docs/providers/aws/d/vpc_dhcp_options.html) |
+ | [aws_vpc_endpoint](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint.html) | [aws_vpc_endpoint_service](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint_service.html) |
+ | [aws_vpc_peering_connection](https://www.terraform.io/docs/providers/aws/d/vpc_peering_connection.html) | [aws_vpn_gateway](https://www.terraform.io/docs/providers/aws/d/vpn_gateway.html) |
+ | [aws_workspaces_bundle](https://www.terraform.io/docs/providers/aws/d/workspaces_bundle.html)
