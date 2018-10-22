@@ -27,5 +27,5 @@
  | [alicloud_ram_users](https://www.terraform.io/docs/providers/alicloud/d/ram_users.html) | [alicloud_pvtz_zones](https://www.terraform.io/docs/providers/alicloud/d/pvtz_zones.html) |
  | [alicloud_pvtz_zone_records](https://www.terraform.io/docs/providers/alicloud/d/pvtz_zone_records.html) | [alicloud_cen_instances](https://www.terraform.io/docs/providers/alicloud/d/cen_instances.html) |
  | [alicloud_cen_bandwidth_packages](https://www.terraform.io/docs/providers/alicloud/d/cen_bandwidth_packages.html) | [alicloud_cen_bandwidth_limits](https://www.terraform.io/docs/providers/alicloud/d/cen_bandwidth_limits.html) |
- | [alicloud_mns_queues](https://www.terraform.io/docs/providers/alicloud/d/mns_queues.html) | [alicloud_mns_topics](https://www.terraform.io/docs/providers/alicloud/d/mns_topics.html) |
- | [alicloud_mns_topic_subscriptions](https://www.terraform.io/docs/providers/alicloud/d/mns_topic_subscriptions.html)
+ | [alicloud_cen_route_entries](https://www.terraform.io/docs/providers/alicloud/d/cen_route_entries.html) | [alicloud_mns_queues](https://www.terraform.io/docs/providers/alicloud/d/mns_queues.html) |
+ | [alicloud_mns_topics](https://www.terraform.io/docs/providers/alicloud/d/mns_topics.html) | [alicloud_mns_topic_subscriptions](https://www.terraform.io/docs/providers/alicloud/d/mns_topic_subscriptions.html) |
