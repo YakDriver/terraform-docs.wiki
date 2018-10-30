@@ -14,7 +14,8 @@
  | [alicloud_vpn_connections](https://www.terraform.io/docs/providers/alicloud/d/vpn_connections.html) | [alicloud_security_groups](https://www.terraform.io/docs/providers/alicloud/d/security_groups.html) |
  | [alicloud_security_group_rules](https://www.terraform.io/docs/providers/alicloud/d/security_group_rules.html) | [alicloud_slbs](https://www.terraform.io/docs/providers/alicloud/d/slbs.html) |
  | [alicloud_slb_attachments](https://www.terraform.io/docs/providers/alicloud/d/slb_attachments.html) | [alicloud_slb_listeners](https://www.terraform.io/docs/providers/alicloud/d/slb_listeners.html) |
- | [alicloud_slb_rules](https://www.terraform.io/docs/providers/alicloud/d/slb_rules.html) | [alicloud_slb_server_groups](https://www.terraform.io/docs/providers/alicloud/d/slb_server_groups.html) |
+ | [alicloud_slb_rules](https://www.terraform.io/docs/providers/alicloud/d/slb_rules.html) | [alicloud_slb_server_certificates](https://www.terraform.io/docs/providers/alicloud/d/slb_server_certificates.html) |
+ | [alicloud_slb_server_groups](https://www.terraform.io/docs/providers/alicloud/d/slb_server_groups.html) | [alicloud_slb_acls](https://www.terraform.io/docs/providers/alicloud/d/slb_acls.html) |
  | [alicloud_oss_bucket_objects](https://www.terraform.io/docs/providers/alicloud/d/oss_bucket_objects.html) | [alicloud_oss_buckets](https://www.terraform.io/docs/providers/alicloud/d/oss_buckets.html) |
  | [alicloud_fc_functions](https://www.terraform.io/docs/providers/alicloud/d/fc_functions.html) | [alicloud_fc_services](https://www.terraform.io/docs/providers/alicloud/d/fc_services.html) |
  | [alicloud_fc_triggers](https://www.terraform.io/docs/providers/alicloud/d/fc_triggers.html) | [alicloud_db_instances](https://www.terraform.io/docs/providers/alicloud/d/db_instances.html) |
