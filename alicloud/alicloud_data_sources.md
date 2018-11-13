@@ -4,11 +4,12 @@
 | | |
 | --- | --- |
  | [alicloud_account](https://www.terraform.io/docs/providers/alicloud/d/account.html) | [alicloud_api_gateway_apis](https://www.terraform.io/docs/providers/alicloud/d/api_gateway_apis.html) |
- | [alicloud_api_gateway_groups](https://www.terraform.io/docs/providers/alicloud/d/api_gateway_groups.html) | [alicloud_regions](https://www.terraform.io/docs/providers/alicloud/d/regions.html) |
- | [alicloud_instance_types](https://www.terraform.io/docs/providers/alicloud/d/instance_types.html) | [alicloud_images](https://www.terraform.io/docs/providers/alicloud/d/images.html) |
- | [alicloud_zones](https://www.terraform.io/docs/providers/alicloud/d/zones.html) | [alicloud_key_pairs](https://www.terraform.io/docs/providers/alicloud/d/key_pairs.html) |
- | [alicloud_kms_keys](https://www.terraform.io/docs/providers/alicloud/d/kms_keys.html) | [alicloud_instances](https://www.terraform.io/docs/providers/alicloud/d/instances.html) |
- | [alicloud_disks](https://www.terraform.io/docs/providers/alicloud/d/disks.html) | [alicloud_vpcs](https://www.terraform.io/docs/providers/alicloud/d/vpcs.html) |
+ | [alicloud_api_gateway_groups](https://www.terraform.io/docs/providers/alicloud/d/api_gateway_groups.html) | [alicloud_api_gateway_apps](https://www.terraform.io/docs/providers/alicloud/d/api_gateway_apps.html) |
+ | [alicloud_regions](https://www.terraform.io/docs/providers/alicloud/d/regions.html) | [alicloud_instance_types](https://www.terraform.io/docs/providers/alicloud/d/instance_types.html) |
+ | [alicloud_images](https://www.terraform.io/docs/providers/alicloud/d/images.html) | [alicloud_zones](https://www.terraform.io/docs/providers/alicloud/d/zones.html) |
+ | [alicloud_key_pairs](https://www.terraform.io/docs/providers/alicloud/d/key_pairs.html) | [alicloud_kms_keys](https://www.terraform.io/docs/providers/alicloud/d/kms_keys.html) |
+ | [alicloud_instances](https://www.terraform.io/docs/providers/alicloud/d/instances.html) | [alicloud_disks](https://www.terraform.io/docs/providers/alicloud/d/disks.html) |
+ | [alicloud_network_interfaces](https://www.terraform.io/docs/providers/alicloud/d/network_interfaces.html) | [alicloud_vpcs](https://www.terraform.io/docs/providers/alicloud/d/vpcs.html) |
  | [alicloud_vswitches](https://www.terraform.io/docs/providers/alicloud/d/vswitches.html) | [alicloud_router_interfaces](https://www.terraform.io/docs/providers/alicloud/d/router_interfaces.html) |
  | [alicloud_eips](https://www.terraform.io/docs/providers/alicloud/d/eips.html) | [alicloud_vpn_gateways](https://www.terraform.io/docs/providers/alicloud/d/vpn_gateways.html) |
  | [alicloud_vpn_customer_gateways](https://www.terraform.io/docs/providers/alicloud/d/vpn_customer_gateways.html) | [alicloud_vpn_connections](https://www.terraform.io/docs/providers/alicloud/d/vpn_connections.html) |
