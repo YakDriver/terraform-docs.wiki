@@ -12,9 +12,10 @@
  | [azurerm_data_lake_store](https://www.terraform.io/docs/providers/azurerm/d/data_lake_store.html) | [azurerm_dev_test_lab](https://www.terraform.io/docs/providers/azurerm/d/dev_test_lab.html) |
  | [azurerm_eventhub_namespace](https://www.terraform.io/docs/providers/azurerm/d/eventhub_namespace.html) | [azurerm_image](https://www.terraform.io/docs/providers/azurerm/d/image.html) |
  | [azurerm_key_vault](https://www.terraform.io/docs/providers/azurerm/d/key_vault.html) | [azurerm_key_vault_access_policy](https://www.terraform.io/docs/providers/azurerm/d/key_vault_access_policy.html) |
- | [azurerm_key_vault_secret](https://www.terraform.io/docs/providers/azurerm/d/key_vault_secret.html) | [azurerm_kubernetes_cluster](https://www.terraform.io/docs/providers/azurerm/d/kubernetes_cluster.html) |
- | [azurerm_log_analytics_workspace](https://www.terraform.io/docs/providers/azurerm/d/log_analytics_workspace.html) | [azurerm_logic_app_workflow](https://www.terraform.io/docs/providers/azurerm/d/logic_app_workflow.html) |
- | [azurerm_managed_disk](https://www.terraform.io/docs/providers/azurerm/d/managed_disk.html) | [azurerm_management_group](https://www.terraform.io/docs/providers/azurerm/d/management_group.html) |
+ | [azurerm_key_vault_key](https://www.terraform.io/docs/providers/azurerm/d/key_vault_key.html) | [azurerm_key_vault_secret](https://www.terraform.io/docs/providers/azurerm/d/key_vault_secret.html) |
+ | [azurerm_kubernetes_cluster](https://www.terraform.io/docs/providers/azurerm/d/kubernetes_cluster.html) | [azurerm_log_analytics_workspace](https://www.terraform.io/docs/providers/azurerm/d/log_analytics_workspace.html) |
+ | [azurerm_logic_app_workflow](https://www.terraform.io/docs/providers/azurerm/d/logic_app_workflow.html) | [azurerm_managed_disk](https://www.terraform.io/docs/providers/azurerm/d/managed_disk.html) |
+ | [azurerm_management_group](https://www.terraform.io/docs/providers/azurerm/d/management_group.html) | [azurerm_monitor_diagnostic_categories](https://www.terraform.io/docs/providers/azurerm/d/monitor_diagnostic_categories.html) |
  | [azurerm_monitor_log_profile](https://www.terraform.io/docs/providers/azurerm/d/monitor_log_profile.html) | [azurerm_network_interface](https://www.terraform.io/docs/providers/azurerm/d/network_interface.html) |
  | [azurerm_network_security_group](https://www.terraform.io/docs/providers/azurerm/d/network_security_group.html) | [azurerm_notification_hub_namespace](https://www.terraform.io/docs/providers/azurerm/d/notification_hub_namespace.html) |
  | [azurerm_platform_image](https://www.terraform.io/docs/providers/azurerm/d/platform_image.html) | [azurerm_public_ip](https://www.terraform.io/docs/providers/azurerm/d/public_ip.html) |
