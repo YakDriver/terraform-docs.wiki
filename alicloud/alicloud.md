@@ -15,4 +15,4 @@
  | [CDN Resources](alicloud_cdn_resources) | [KMS Resources](alicloud_kms_resources) |
  | [Table Store Resources](alicloud_table_store_resources) | [Private Zone Resources](alicloud_private_zone_resources) |
  | [MNS  Resources](alicloud_mns__resources) | [Api Gateway Resources](alicloud_api_gateway_resources) |
- | [Datahub Service Resources](alicloud_datahub_service_resources)
+ | [Datahub Service Resources](alicloud_datahub_service_resources) | [DRDS Resources](alicloud_drds_resources) |
