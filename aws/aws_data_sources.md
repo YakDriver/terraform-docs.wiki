@@ -48,13 +48,14 @@
  | [aws_partition](https://www.terraform.io/docs/providers/aws/d/partition.html) | [aws_prefix_list](https://www.terraform.io/docs/providers/aws/d/prefix_list.html) |
  | [aws_pricing_product](https://www.terraform.io/docs/providers/aws/d/pricing_product.html) | [aws_rds_cluster](https://www.terraform.io/docs/providers/aws/d/rds_cluster.html) |
  | [aws_redshift_cluster](https://www.terraform.io/docs/providers/aws/d/redshift_cluster.html) | [aws_redshift_service_account](https://www.terraform.io/docs/providers/aws/d/redshift_service_account.html) |
- | [aws_region](https://www.terraform.io/docs/providers/aws/d/region.html) | [aws_route53_zone](https://www.terraform.io/docs/providers/aws/d/route53_zone.html) |
- | [aws_route_table](https://www.terraform.io/docs/providers/aws/d/route_table.html) | [aws_route_tables](https://www.terraform.io/docs/providers/aws/d/route_tables.html) |
- | [aws_route](https://www.terraform.io/docs/providers/aws/d/route.html) | [aws_s3_bucket](https://www.terraform.io/docs/providers/aws/d/s3_bucket.html) |
- | [aws_s3_bucket_object](https://www.terraform.io/docs/providers/aws/d/s3_bucket_object.html) | [aws_secretsmanager_secret](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret.html) |
- | [aws_secretsmanager_secret_version](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret_version.html) | [aws_security_group](https://www.terraform.io/docs/providers/aws/d/security_group.html) |
- | [aws_security_groups](https://www.terraform.io/docs/providers/aws/d/security_groups.html) | [aws_sqs_queue](https://www.terraform.io/docs/providers/aws/d/sqs_queue.html) |
- | [aws_sns_topic](https://www.terraform.io/docs/providers/aws/d/sns_topic.html) | [aws_ssm_parameter](https://www.terraform.io/docs/providers/aws/d/ssm_parameter.html) |
+ | [aws_region](https://www.terraform.io/docs/providers/aws/d/region.html) | [aws_route53_delegation_set](https://www.terraform.io/docs/providers/aws/d/route53_delegation_set.html) |
+ | [aws_route53_zone](https://www.terraform.io/docs/providers/aws/d/route53_zone.html) | [aws_route_table](https://www.terraform.io/docs/providers/aws/d/route_table.html) |
+ | [aws_route_tables](https://www.terraform.io/docs/providers/aws/d/route_tables.html) | [aws_route](https://www.terraform.io/docs/providers/aws/d/route.html) |
+ | [aws_s3_bucket](https://www.terraform.io/docs/providers/aws/d/s3_bucket.html) | [aws_s3_bucket_object](https://www.terraform.io/docs/providers/aws/d/s3_bucket_object.html) |
+ | [aws_secretsmanager_secret](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret.html) | [aws_secretsmanager_secret_version](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret_version.html) |
+ | [aws_security_group](https://www.terraform.io/docs/providers/aws/d/security_group.html) | [aws_security_groups](https://www.terraform.io/docs/providers/aws/d/security_groups.html) |
+ | [aws_sqs_queue](https://www.terraform.io/docs/providers/aws/d/sqs_queue.html) | [aws_sns_topic](https://www.terraform.io/docs/providers/aws/d/sns_topic.html) |
+ | [aws_ssm_document](https://www.terraform.io/docs/providers/aws/d/ssm_document.html) | [aws_ssm_parameter](https://www.terraform.io/docs/providers/aws/d/ssm_parameter.html) |
  | [aws_storagegateway_local_disk](https://www.terraform.io/docs/providers/aws/d/storagegateway_local_disk.html) | [aws_subnet](https://www.terraform.io/docs/providers/aws/d/subnet.html) |
  | [aws_subnet_ids](https://www.terraform.io/docs/providers/aws/d/subnet_ids.html) | [aws_vpcs](https://www.terraform.io/docs/providers/aws/d/vpcs.html) |
  | [aws_vpc](https://www.terraform.io/docs/providers/aws/d/vpc.html) | [aws_vpc_dhcp_options](https://www.terraform.io/docs/providers/aws/d/vpc_dhcp_options.html) |
