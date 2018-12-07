@@ -1,0 +1,6 @@
+[aws](aws)
+# AppMesh Resources
+
+| | |
+| --- | --- |
+ | [aws_appmesh_mesh](https://www.terraform.io/docs/providers/aws/r/appmesh_mesh.html) | [aws_appmesh_virtual_router](https://www.terraform.io/docs/providers/aws/r/appmesh_virtual_router.html) |
