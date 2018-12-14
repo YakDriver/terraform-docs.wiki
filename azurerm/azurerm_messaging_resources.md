@@ -12,4 +12,4 @@
  | [azurerm_servicebus_namespace_authorization_rule](https://www.terraform.io/docs/providers/azurerm/r/servicebus_namespace_authorization_rule.html) | [azurerm_servicebus_queue](https://www.terraform.io/docs/providers/azurerm/r/servicebus_queue.html) |
  | [azurerm_servicebus_queue_authorization_rule](https://www.terraform.io/docs/providers/azurerm/r/servicebus_queue_authorization_rule.html) | [azurerm_servicebus_subscription](https://www.terraform.io/docs/providers/azurerm/r/servicebus_subscription.html) |
  | [azurerm_servicebus_subscription_rule](https://www.terraform.io/docs/providers/azurerm/r/servicebus_subscription_rule.html) | [azurerm_servicebus_topic](https://www.terraform.io/docs/providers/azurerm/r/servicebus_topic.html) |
- | [azurerm_servicebus_topic_authorization_rule](https://www.terraform.io/docs/providers/azurerm/r/servicebus_topic_authorization_rule.html)
+ | [azurerm_servicebus_topic_authorization_rule](https://www.terraform.io/docs/providers/azurerm/r/servicebus_topic_authorization_rule.html) | [azurerm_signalr_service](https://www.terraform.io/docs/providers/azurerm/r/signalr_service.html) |

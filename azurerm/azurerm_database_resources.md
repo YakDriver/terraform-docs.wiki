@@ -3,6 +3,7 @@
 
 | | |
 | --- | --- |
+ | [azurerm_mariadb_database](https://www.terraform.io/docs/providers/azurerm/r/mariadb_database.html) | [azurerm_mariadb_server](https://www.terraform.io/docs/providers/azurerm/r/mariadb_server.html) |
  | [azurerm_mysql_configuration](https://www.terraform.io/docs/providers/azurerm/r/mysql_configuration.html) | [azurerm_mysql_database](https://www.terraform.io/docs/providers/azurerm/r/mysql_database.html) |
  | [azurerm_mysql_firewall_rule](https://www.terraform.io/docs/providers/azurerm/r/mysql_firewall_rule.html) | [azurerm_mysql_server](https://www.terraform.io/docs/providers/azurerm/r/mysql_server.html) |
  | [azurerm_mysql_virtual_network_rule](https://www.terraform.io/docs/providers/azurerm/r/mysql_virtual_network_rule.html) | [azurerm_postgresql_configuration](https://www.terraform.io/docs/providers/azurerm/r/postgresql_configuration.html) |
