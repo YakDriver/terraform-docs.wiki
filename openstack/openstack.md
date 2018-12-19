@@ -10,4 +10,4 @@
  | [Identity Resources](openstack_identity_resources) | [Images Resources](openstack_images_resources) |
  | [Networking Resources](openstack_networking_resources) | [Load Balancer Resources](openstack_load_balancer_resources) |
  | [Firewall Resources](openstack_firewall_resources) | [Object Storage Resources](openstack_object_storage_resources) |
- | [VPNaaS Resources](openstack_vpnaas_resources)
+ | [VPNaaS Resources](openstack_vpnaas_resources) | [Shared File System](openstack_shared_file_system) |
