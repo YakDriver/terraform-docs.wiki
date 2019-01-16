@@ -13,4 +13,6 @@
  | [openstack_images_image_v2](https://www.terraform.io/docs/providers/openstack/d/images_image_v2.html) | [openstack_networking_floatingip_v2](https://www.terraform.io/docs/providers/openstack/d/networking_floatingip_v2.html) |
  | [openstack_networking_network_v2](https://www.terraform.io/docs/providers/openstack/d/networking_network_v2.html) | [openstack_networking_router_v2](https://www.terraform.io/docs/providers/openstack/d/networking_router_v2.html) |
  | [openstack_networking_secgroup_v2](https://www.terraform.io/docs/providers/openstack/d/networking_secgroup_v2.html) | [openstack_networking_subnet_v2](https://www.terraform.io/docs/providers/openstack/d/networking_subnet_v2.html) |
- | [openstack_networking_subnetpool_v2](https://www.terraform.io/docs/providers/openstack/d/networking_subnetpool_v2.html)
+ | [openstack_networking_subnetpool_v2](https://www.terraform.io/docs/providers/openstack/d/networking_subnetpool_v2.html) | [openstack_networking_port_v2](https://www.terraform.io/docs/providers/openstack/d/networking_port_v2.html) |
+ | [openstack_networking_port_ids_v2](https://www.terraform.io/docs/providers/openstack/d/networking_port_ids_v2.html) | [openstack_sharedfilesystem_share_v2](https://www.terraform.io/docs/providers/openstack/d/sharedfilesystem_share_v2.html) |
+ | [openstack_sharedfilesystem_sharenetwork_v2](https://www.terraform.io/docs/providers/openstack/d/sharedfilesystem_sharenetwork_v2.html) | [openstack_sharedfilesystem_snapshot_v2](https://www.terraform.io/docs/providers/openstack/d/sharedfilesystem_snapshot_v2.html) |
