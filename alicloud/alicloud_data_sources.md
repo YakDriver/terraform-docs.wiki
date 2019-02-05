@@ -32,4 +32,4 @@
  | [alicloud_cen_bandwidth_packages](https://www.terraform.io/docs/providers/alicloud/d/cen_bandwidth_packages.html) | [alicloud_cen_bandwidth_limits](https://www.terraform.io/docs/providers/alicloud/d/cen_bandwidth_limits.html) |
  | [alicloud_cen_route_entries](https://www.terraform.io/docs/providers/alicloud/d/cen_route_entries.html) | [alicloud_cen_region_route_entries](https://www.terraform.io/docs/providers/alicloud/d/cen_region_route_entries.html) |
  | [alicloud_mns_queues](https://www.terraform.io/docs/providers/alicloud/d/mns_queues.html) | [alicloud_mns_topics](https://www.terraform.io/docs/providers/alicloud/d/mns_topics.html) |
- | [alicloud_mns_topic_subscriptions](https://www.terraform.io/docs/providers/alicloud/d/mns_topic_subscriptions.html)
+ | [alicloud_mns_topic_subscriptions](https://www.terraform.io/docs/providers/alicloud/d/mns_topic_subscriptions.html) | [alicloud_elasticsearch_instances](https://www.terraform.io/docs/providers/alicloud/d/elasticsearch.html) |
