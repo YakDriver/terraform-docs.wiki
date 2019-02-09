@@ -14,6 +14,7 @@
  | [aws_autoscaling_schedule](https://www.terraform.io/docs/providers/aws/r/autoscaling_schedule.html) | [aws_snapshot_create_volume_permission](https://www.terraform.io/docs/providers/aws/r/snapshot_create_volume_permission.html) |
  | [aws_ebs_snapshot](https://www.terraform.io/docs/providers/aws/r/ebs_snapshot.html) | [aws_ebs_snapshot_copy](https://www.terraform.io/docs/providers/aws/r/ebs_snapshot_copy.html) |
  | [aws_ebs_volume](https://www.terraform.io/docs/providers/aws/r/ebs_volume.html) | [aws_ec2_capacity_reservation](https://www.terraform.io/docs/providers/aws/r/ec2_capacity_reservation.html) |
+ | [aws_ec2_client_vpn_endpoint](https://www.terraform.io/docs/providers/aws/r/ec2_client_vpn_endpoint.html) | [aws_ec2_client_vpn_network_association](https://www.terraform.io/docs/providers/aws/r/ec2_client_vpn_network_association.html) |
  | [aws_ec2_fleet](https://www.terraform.io/docs/providers/aws/r/ec2_fleet.html) | [aws_ec2_transit_gateway](https://www.terraform.io/docs/providers/aws/r/ec2_transit_gateway.html) |
  | [aws_ec2_transit_gateway_route](https://www.terraform.io/docs/providers/aws/r/ec2_transit_gateway_route.html) | [aws_ec2_transit_gateway_route_table](https://www.terraform.io/docs/providers/aws/r/ec2_transit_gateway_route_table.html) |
  | [aws_ec2_transit_gateway_route_table_association](https://www.terraform.io/docs/providers/aws/r/ec2_transit_gateway_route_table_association.html) | [aws_ec2_transit_gateway_route_table_propagation](https://www.terraform.io/docs/providers/aws/r/ec2_transit_gateway_route_table_propagation.html) |
