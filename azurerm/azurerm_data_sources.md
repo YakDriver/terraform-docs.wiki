@@ -21,10 +21,11 @@
  | [azurerm_monitor_action_group](https://www.terraform.io/docs/providers/azurerm/d/monitor_action_group.html) | [azurerm_monitor_diagnostic_categories](https://www.terraform.io/docs/providers/azurerm/d/monitor_diagnostic_categories.html) |
  | [azurerm_monitor_log_profile](https://www.terraform.io/docs/providers/azurerm/d/monitor_log_profile.html) | [azurerm_network_interface](https://www.terraform.io/docs/providers/azurerm/d/network_interface.html) |
  | [azurerm_network_security_group](https://www.terraform.io/docs/providers/azurerm/d/network_security_group.html) | [azurerm_notification_hub_namespace](https://www.terraform.io/docs/providers/azurerm/d/notification_hub_namespace.html) |
- | [azurerm_platform_image](https://www.terraform.io/docs/providers/azurerm/d/platform_image.html) | [azurerm_public_ip](https://www.terraform.io/docs/providers/azurerm/d/public_ip.html) |
- | [azurerm_public_ips](https://www.terraform.io/docs/providers/azurerm/d/public_ips.html) | [azurerm_recovery_services_vault](https://www.terraform.io/docs/providers/azurerm/d/recovery_services_vault.html) |
- | [azurerm_resource_group](https://www.terraform.io/docs/providers/azurerm/d/resource_group.html) | [azurerm_role_definition](https://www.terraform.io/docs/providers/azurerm/d/role_definition.html) |
- | [azurerm_route_table](https://www.terraform.io/docs/providers/azurerm/d/route_table.html) | [azurerm_scheduler_job_collection](https://www.terraform.io/docs/providers/azurerm/d/scheduler_job_collection.html) |
+ | [azurerm_platform_image](https://www.terraform.io/docs/providers/azurerm/d/platform_image.html) | [azurerm_policy_definition](https://www.terraform.io/docs/providers/azurerm/d/policy_definition.html) |
+ | [azurerm_public_ip](https://www.terraform.io/docs/providers/azurerm/d/public_ip.html) | [azurerm_public_ips](https://www.terraform.io/docs/providers/azurerm/d/public_ips.html) |
+ | [azurerm_recovery_services_vault](https://www.terraform.io/docs/providers/azurerm/d/recovery_services_vault.html) | [azurerm_resource_group](https://www.terraform.io/docs/providers/azurerm/d/resource_group.html) |
+ | [azurerm_role_definition](https://www.terraform.io/docs/providers/azurerm/d/role_definition.html) | [azurerm_route_table](https://www.terraform.io/docs/providers/azurerm/d/route_table.html) |
+ | [azurerm_scheduler_job_collection](https://www.terraform.io/docs/providers/azurerm/d/scheduler_job_collection.html) | [azurerm_servicebus_namespace](https://www.terraform.io/docs/providers/azurerm/d/servicebus_namespace.html) |
  | [azurerm_shared_image](https://www.terraform.io/docs/providers/azurerm/d/shared_image.html) | [azurerm_shared_image_gallery](https://www.terraform.io/docs/providers/azurerm/d/shared_image_gallery.html) |
  | [azurerm_shared_image_version](https://www.terraform.io/docs/providers/azurerm/d/shared_image_version.html) | [azurerm_storage_account](https://www.terraform.io/docs/providers/azurerm/d/storage_account.html) |
  | [azurerm_storage_account_sas](https://www.terraform.io/docs/providers/azurerm/d/storage_account_sas.html) | [azurerm_subnet](https://www.terraform.io/docs/providers/azurerm/d/subnet.html) |
