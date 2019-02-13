@@ -3,4 +3,4 @@
 
 | | |
 | --- | --- |
- | [google_sourcerepo_repository](https://www.terraform.io/docs/providers/google/r/sourcerepo_repository.html)
+ | [google_sourcerepo_repository](https://www.terraform.io/docs/providers/google/r/source_repo_repository.html)

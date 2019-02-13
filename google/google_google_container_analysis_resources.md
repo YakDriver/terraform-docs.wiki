@@ -3,4 +3,4 @@
 
 | | |
 | --- | --- |
- | [google_container_analysis_note](https://www.terraform.io/docs/providers/google/r/containeranalysis_note.html)
+ | [google_container_analysis_note](https://www.terraform.io/docs/providers/google/r/container_analysis_note.html)
