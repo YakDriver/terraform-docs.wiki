@@ -3,9 +3,11 @@
 
 | | |
 | --- | --- |
- | [azurerm_api_management](https://www.terraform.io/docs/providers/azurerm/d/api_management.html) | [azurerm_application_security_group](https://www.terraform.io/docs/providers/azurerm/d/application_security_group.html) |
- | [azurerm_app_service](https://www.terraform.io/docs/providers/azurerm/d/app_service.html) | [azurerm_app_service_plan](https://www.terraform.io/docs/providers/azurerm/d/app_service_plan.html) |
- | [azurerm_application_insights](https://www.terraform.io/docs/providers/azurerm/d/application_insights.html) | [azurerm_azuread_application](https://www.terraform.io/docs/providers/azurerm/d/azuread_application.html) |
+ | [azurerm_api_management](https://www.terraform.io/docs/providers/azurerm/d/api_management.html) | [azurerm_api_management_group](https://www.terraform.io/docs/providers/azurerm/d/api_management_group.html) |
+ | [azurerm_api_management_product](https://www.terraform.io/docs/providers/azurerm/d/api_management_product.html) | [azurerm_api_management_user](https://www.terraform.io/docs/providers/azurerm/d/api_management_user.html) |
+ | [azurerm_application_security_group](https://www.terraform.io/docs/providers/azurerm/d/application_security_group.html) | [azurerm_app_service](https://www.terraform.io/docs/providers/azurerm/d/app_service.html) |
+ | [azurerm_app_service_plan](https://www.terraform.io/docs/providers/azurerm/d/app_service_plan.html) | [azurerm_application_insights](https://www.terraform.io/docs/providers/azurerm/d/application_insights.html) |
+ | [azurerm_availability_set](https://www.terraform.io/docs/providers/azurerm/d/availability_set.html) | [azurerm_azuread_application](https://www.terraform.io/docs/providers/azurerm/d/azuread_application.html) |
  | [azurerm_azuread_service_principal](https://www.terraform.io/docs/providers/azurerm/d/azuread_service_principal.html) | [azurerm_batch_account](https://www.terraform.io/docs/providers/azurerm/d/batch_account.html) |
  | [azurerm_batch_pool](https://www.terraform.io/docs/providers/azurerm/d/batch_pool.html) | [azurerm_builtin_role_definition](https://www.terraform.io/docs/providers/azurerm/d/builtin_role_definition.html) |
  | [azurerm_cdn_profile](https://www.terraform.io/docs/providers/azurerm/d/cdn_profile.html) | [azurerm_client_config](https://www.terraform.io/docs/providers/azurerm/d/client_config.html) |
@@ -20,10 +22,11 @@
  | [azurerm_managed_disk](https://www.terraform.io/docs/providers/azurerm/d/managed_disk.html) | [azurerm_management_group](https://www.terraform.io/docs/providers/azurerm/d/management_group.html) |
  | [azurerm_monitor_action_group](https://www.terraform.io/docs/providers/azurerm/d/monitor_action_group.html) | [azurerm_monitor_diagnostic_categories](https://www.terraform.io/docs/providers/azurerm/d/monitor_diagnostic_categories.html) |
  | [azurerm_monitor_log_profile](https://www.terraform.io/docs/providers/azurerm/d/monitor_log_profile.html) | [azurerm_network_interface](https://www.terraform.io/docs/providers/azurerm/d/network_interface.html) |
- | [azurerm_network_security_group](https://www.terraform.io/docs/providers/azurerm/d/network_security_group.html) | [azurerm_notification_hub_namespace](https://www.terraform.io/docs/providers/azurerm/d/notification_hub_namespace.html) |
- | [azurerm_platform_image](https://www.terraform.io/docs/providers/azurerm/d/platform_image.html) | [azurerm_policy_definition](https://www.terraform.io/docs/providers/azurerm/d/policy_definition.html) |
- | [azurerm_public_ip](https://www.terraform.io/docs/providers/azurerm/d/public_ip.html) | [azurerm_public_ips](https://www.terraform.io/docs/providers/azurerm/d/public_ips.html) |
- | [azurerm_recovery_services_vault](https://www.terraform.io/docs/providers/azurerm/d/recovery_services_vault.html) | [azurerm_resource_group](https://www.terraform.io/docs/providers/azurerm/d/resource_group.html) |
+ | [azurerm_network_security_group](https://www.terraform.io/docs/providers/azurerm/d/network_security_group.html) | [azurerm_network_watcher](https://www.terraform.io/docs/providers/azurerm/d/network_watcher.html) |
+ | [azurerm_notification_hub_namespace](https://www.terraform.io/docs/providers/azurerm/d/notification_hub_namespace.html) | [azurerm_platform_image](https://www.terraform.io/docs/providers/azurerm/d/platform_image.html) |
+ | [azurerm_policy_definition](https://www.terraform.io/docs/providers/azurerm/d/policy_definition.html) | [azurerm_public_ip](https://www.terraform.io/docs/providers/azurerm/d/public_ip.html) |
+ | [azurerm_public_ips](https://www.terraform.io/docs/providers/azurerm/d/public_ips.html) | [azurerm_recovery_services_vault](https://www.terraform.io/docs/providers/azurerm/d/recovery_services_vault.html) |
+ | [azurerm_recovery_services_protection_policy_vm](https://www.terraform.io/docs/providers/azurerm/d/recovery_services_protection_policy_vm.html) | [azurerm_resource_group](https://www.terraform.io/docs/providers/azurerm/d/resource_group.html) |
  | [azurerm_role_definition](https://www.terraform.io/docs/providers/azurerm/d/role_definition.html) | [azurerm_route_table](https://www.terraform.io/docs/providers/azurerm/d/route_table.html) |
  | [azurerm_scheduler_job_collection](https://www.terraform.io/docs/providers/azurerm/d/scheduler_job_collection.html) | [azurerm_servicebus_namespace](https://www.terraform.io/docs/providers/azurerm/d/servicebus_namespace.html) |
  | [azurerm_shared_image](https://www.terraform.io/docs/providers/azurerm/d/shared_image.html) | [azurerm_shared_image_gallery](https://www.terraform.io/docs/providers/azurerm/d/shared_image_gallery.html) |

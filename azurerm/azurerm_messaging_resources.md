@@ -3,6 +3,7 @@
 
 | | |
 | --- | --- |
+ | [azurerm_eventgrid_domain](https://www.terraform.io/docs/providers/azurerm/r/eventgrid_domain.html) | [azurerm_eventgrid_event_subscription](https://www.terraform.io/docs/providers/azurerm/r/eventgrid_event_subscription.html) |
  | [azurerm_eventgrid_topic](https://www.terraform.io/docs/providers/azurerm/r/eventgrid_topic.html) | [azurerm_eventhub](https://www.terraform.io/docs/providers/azurerm/r/eventhub.html) |
  | [azurerm_eventhub_authorization_rule](https://www.terraform.io/docs/providers/azurerm/r/eventhub_authorization_rule.html) | [azurerm_eventhub_consumer_group](https://www.terraform.io/docs/providers/azurerm/r/eventhub_consumer_group.html) |
  | [azurerm_eventhub_namespace](https://www.terraform.io/docs/providers/azurerm/r/eventhub_namespace.html) | [azurerm_eventhub_namespace_authorization_rule](https://www.terraform.io/docs/providers/azurerm/r/eventhub_namespace_authorization_rule.html) |

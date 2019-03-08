@@ -24,3 +24,4 @@
  | [Search Resources](azurerm_search_resources) | [Security Center Resources](azurerm_security_center_resources) |
  | [Scheduler Resources](azurerm_scheduler_resources) | [Service Fabric Resources](azurerm_service_fabric_resources) |
  | [Storage Resources](azurerm_storage_resources) | [Template Resources](azurerm_template_resources) |
+ | [Media Resources](azurerm_media_resources)
