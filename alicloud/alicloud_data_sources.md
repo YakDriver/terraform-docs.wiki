@@ -19,17 +19,18 @@
  | [alicloud_slb_ca_certificates](https://www.terraform.io/docs/providers/alicloud/d/slb_ca_certificates.html) | [alicloud_slb_server_certificates](https://www.terraform.io/docs/providers/alicloud/d/slb_server_certificates.html) |
  | [alicloud_slb_server_groups](https://www.terraform.io/docs/providers/alicloud/d/slb_server_groups.html) | [alicloud_slb_acls](https://www.terraform.io/docs/providers/alicloud/d/slb_acls.html) |
  | [alicloud_oss_bucket_objects](https://www.terraform.io/docs/providers/alicloud/d/oss_bucket_objects.html) | [alicloud_oss_buckets](https://www.terraform.io/docs/providers/alicloud/d/oss_buckets.html) |
- | [alicloud_fc_functions](https://www.terraform.io/docs/providers/alicloud/d/fc_functions.html) | [alicloud_fc_services](https://www.terraform.io/docs/providers/alicloud/d/fc_services.html) |
- | [alicloud_fc_triggers](https://www.terraform.io/docs/providers/alicloud/d/fc_triggers.html) | [alicloud_db_instances](https://www.terraform.io/docs/providers/alicloud/d/db_instances.html) |
- | [alicloud_kvstore_instances](https://www.terraform.io/docs/providers/alicloud/d/kvstore_instances.html) | [alicloud_mongo_instances](https://www.terraform.io/docs/providers/alicloud/d/mongo_instances.html) |
- | [alicloud_dns_domain_groups](https://www.terraform.io/docs/providers/alicloud/d/dns_domain_groups.html) | [alicloud_dns_domain_records](https://www.terraform.io/docs/providers/alicloud/d/dns_domain_records.html) |
- | [alicloud_dns_groups](https://www.terraform.io/docs/providers/alicloud/d/dns_groups.html) | [alicloud_dns_records](https://www.terraform.io/docs/providers/alicloud/d/dns_records.html) |
- | [alicloud_dns_domains](https://www.terraform.io/docs/providers/alicloud/d/dns_domains.html) | [alicloud_ram_account_aliases](https://www.terraform.io/docs/providers/alicloud/d/ram_account_aliases.html) |
- | [alicloud_ram_account_alias](https://www.terraform.io/docs/providers/alicloud/d/ram_alias.html) | [alicloud_ram_groups](https://www.terraform.io/docs/providers/alicloud/d/ram_groups.html) |
- | [alicloud_ram_policies](https://www.terraform.io/docs/providers/alicloud/d/ram_policies.html) | [alicloud_ram_roles](https://www.terraform.io/docs/providers/alicloud/d/ram_roles.html) |
- | [alicloud_ram_users](https://www.terraform.io/docs/providers/alicloud/d/ram_users.html) | [alicloud_pvtz_zones](https://www.terraform.io/docs/providers/alicloud/d/pvtz_zones.html) |
- | [alicloud_pvtz_zone_records](https://www.terraform.io/docs/providers/alicloud/d/pvtz_zone_records.html) | [alicloud_cen_instances](https://www.terraform.io/docs/providers/alicloud/d/cen_instances.html) |
- | [alicloud_cen_bandwidth_packages](https://www.terraform.io/docs/providers/alicloud/d/cen_bandwidth_packages.html) | [alicloud_cen_bandwidth_limits](https://www.terraform.io/docs/providers/alicloud/d/cen_bandwidth_limits.html) |
- | [alicloud_cen_route_entries](https://www.terraform.io/docs/providers/alicloud/d/cen_route_entries.html) | [alicloud_cen_region_route_entries](https://www.terraform.io/docs/providers/alicloud/d/cen_region_route_entries.html) |
- | [alicloud_mns_queues](https://www.terraform.io/docs/providers/alicloud/d/mns_queues.html) | [alicloud_mns_topics](https://www.terraform.io/docs/providers/alicloud/d/mns_topics.html) |
- | [alicloud_mns_topic_subscriptions](https://www.terraform.io/docs/providers/alicloud/d/mns_topic_subscriptions.html) | [alicloud_elasticsearch_instances](https://www.terraform.io/docs/providers/alicloud/d/elasticsearch.html) |
+ | [alicloud_cs_kubernetes_clusters](https://www.terraform.io/docs/providers/alicloud/d/cs_kubernetes_clusters.html) | [alicloud_fc_functions](https://www.terraform.io/docs/providers/alicloud/d/fc_functions.html) |
+ | [alicloud_fc_services](https://www.terraform.io/docs/providers/alicloud/d/fc_services.html) | [alicloud_fc_triggers](https://www.terraform.io/docs/providers/alicloud/d/fc_triggers.html) |
+ | [alicloud_db_instances](https://www.terraform.io/docs/providers/alicloud/d/db_instances.html) | [alicloud_kvstore_instances](https://www.terraform.io/docs/providers/alicloud/d/kvstore_instances.html) |
+ | [alicloud_mongo_instances](https://www.terraform.io/docs/providers/alicloud/d/mongo_instances.html) | [alicloud_dns_domain_groups](https://www.terraform.io/docs/providers/alicloud/d/dns_domain_groups.html) |
+ | [alicloud_dns_domain_records](https://www.terraform.io/docs/providers/alicloud/d/dns_domain_records.html) | [alicloud_dns_groups](https://www.terraform.io/docs/providers/alicloud/d/dns_groups.html) |
+ | [alicloud_dns_records](https://www.terraform.io/docs/providers/alicloud/d/dns_records.html) | [alicloud_dns_domains](https://www.terraform.io/docs/providers/alicloud/d/dns_domains.html) |
+ | [alicloud_ram_account_aliases](https://www.terraform.io/docs/providers/alicloud/d/ram_account_aliases.html) | [alicloud_ram_account_alias](https://www.terraform.io/docs/providers/alicloud/d/ram_alias.html) |
+ | [alicloud_ram_groups](https://www.terraform.io/docs/providers/alicloud/d/ram_groups.html) | [alicloud_ram_policies](https://www.terraform.io/docs/providers/alicloud/d/ram_policies.html) |
+ | [alicloud_ram_roles](https://www.terraform.io/docs/providers/alicloud/d/ram_roles.html) | [alicloud_ram_users](https://www.terraform.io/docs/providers/alicloud/d/ram_users.html) |
+ | [alicloud_pvtz_zones](https://www.terraform.io/docs/providers/alicloud/d/pvtz_zones.html) | [alicloud_pvtz_zone_records](https://www.terraform.io/docs/providers/alicloud/d/pvtz_zone_records.html) |
+ | [alicloud_cen_instances](https://www.terraform.io/docs/providers/alicloud/d/cen_instances.html) | [alicloud_cen_bandwidth_packages](https://www.terraform.io/docs/providers/alicloud/d/cen_bandwidth_packages.html) |
+ | [alicloud_cen_bandwidth_limits](https://www.terraform.io/docs/providers/alicloud/d/cen_bandwidth_limits.html) | [alicloud_cen_route_entries](https://www.terraform.io/docs/providers/alicloud/d/cen_route_entries.html) |
+ | [alicloud_cen_region_route_entries](https://www.terraform.io/docs/providers/alicloud/d/cen_region_route_entries.html) | [alicloud_mns_queues](https://www.terraform.io/docs/providers/alicloud/d/mns_queues.html) |
+ | [alicloud_mns_topics](https://www.terraform.io/docs/providers/alicloud/d/mns_topics.html) | [alicloud_mns_topic_subscriptions](https://www.terraform.io/docs/providers/alicloud/d/mns_topic_subscriptions.html) |
+ | [alicloud_elasticsearch_instances](https://www.terraform.io/docs/providers/alicloud/d/elasticsearch.html)
