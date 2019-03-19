@@ -18,3 +18,4 @@
  | [Private Zone Resources](alicloud_private_zone_resources) | [MNS  Resources](alicloud_mns__resources) |
  | [Api Gateway Resources](alicloud_api_gateway_resources) | [Datahub Service Resources](alicloud_datahub_service_resources) |
  | [Elasticsearch Resources](alicloud_elasticsearch_resources) | [NAS Resources](alicloud_nas_resources) |
+ | [Actiontrail Resources](alicloud_actiontrail_resources)
