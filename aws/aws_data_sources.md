@@ -61,7 +61,8 @@
  | [aws_sqs_queue](https://www.terraform.io/docs/providers/aws/d/sqs_queue.html) | [aws_ssm_document](https://www.terraform.io/docs/providers/aws/d/ssm_document.html) |
  | [aws_ssm_parameter](https://www.terraform.io/docs/providers/aws/d/ssm_parameter.html) | [aws_storagegateway_local_disk](https://www.terraform.io/docs/providers/aws/d/storagegateway_local_disk.html) |
  | [aws_subnet](https://www.terraform.io/docs/providers/aws/d/subnet.html) | [aws_subnet_ids](https://www.terraform.io/docs/providers/aws/d/subnet_ids.html) |
- | [aws_vpc](https://www.terraform.io/docs/providers/aws/d/vpc.html) | [aws_vpc_dhcp_options](https://www.terraform.io/docs/providers/aws/d/vpc_dhcp_options.html) |
- | [aws_vpc_endpoint](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint.html) | [aws_vpc_endpoint_service](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint_service.html) |
- | [aws_vpc_peering_connection](https://www.terraform.io/docs/providers/aws/d/vpc_peering_connection.html) | [aws_vpcs](https://www.terraform.io/docs/providers/aws/d/vpcs.html) |
- | [aws_vpn_gateway](https://www.terraform.io/docs/providers/aws/d/vpn_gateway.html) | [aws_workspaces_bundle](https://www.terraform.io/docs/providers/aws/d/workspaces_bundle.html) |
+ | [aws_transfer_server](https://www.terraform.io/docs/providers/aws/d/transfer_server.html) | [aws_vpc](https://www.terraform.io/docs/providers/aws/d/vpc.html) |
+ | [aws_vpc_dhcp_options](https://www.terraform.io/docs/providers/aws/d/vpc_dhcp_options.html) | [aws_vpc_endpoint](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint.html) |
+ | [aws_vpc_endpoint_service](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint_service.html) | [aws_vpc_peering_connection](https://www.terraform.io/docs/providers/aws/d/vpc_peering_connection.html) |
+ | [aws_vpcs](https://www.terraform.io/docs/providers/aws/d/vpcs.html) | [aws_vpn_gateway](https://www.terraform.io/docs/providers/aws/d/vpn_gateway.html) |
+ | [aws_workspaces_bundle](https://www.terraform.io/docs/providers/aws/d/workspaces_bundle.html)
