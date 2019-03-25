@@ -37,4 +37,6 @@
  | [alicloud_mns_topic_subscriptions](https://www.terraform.io/docs/providers/alicloud/d/mns_topic_subscriptions.html) | [alicloud_drds_instances](https://www.terraform.io/docs/providers/alicloud/d/drds_instances.html) |
  | [alicloud_elasticsearch_instances](https://www.terraform.io/docs/providers/alicloud/d/elasticsearch.html) | [alicloud_nas_access_groups](https://www.terraform.io/docs/providers/alicloud/d/nas_access_groups.html) |
  | [alicloud_nas_access_rules](https://www.terraform.io/docs/providers/alicloud/d/nas_access_rules.html) | [alicloud_nas_file_systems](https://www.terraform.io/docs/providers/alicloud/d/nas_file_systems.html) |
- | [alicloud_nas_mount_targets](https://www.terraform.io/docs/providers/alicloud/d/nas_mount_targets.html)
+ | [alicloud_nas_mount_targets](https://www.terraform.io/docs/providers/alicloud/d/nas_mount_targets.html) | [alicloud_cas_certificates](https://www.terraform.io/docs/providers/alicloud/d/cas_certificates.html) |
+ | [alicloud_actiontrails](https://www.terraform.io/docs/providers/alicloud/d/actiontrails.html) | [alicloud_common_bandwidth_packages](https://www.terraform.io/docs/providers/alicloud/d/common_bandwidth_packages.html) |
+ | [alicloud_route_tables](https://www.terraform.io/docs/providers/alicloud/d/route_tables.html)
