@@ -19,7 +19,7 @@
  | [alicloud_slb_ca_certificates](https://www.terraform.io/docs/providers/alicloud/d/slb_ca_certificates.html) | [alicloud_slb_server_certificates](https://www.terraform.io/docs/providers/alicloud/d/slb_server_certificates.html) |
  | [alicloud_slb_server_groups](https://www.terraform.io/docs/providers/alicloud/d/slb_server_groups.html) | [alicloud_slb_acls](https://www.terraform.io/docs/providers/alicloud/d/slb_acls.html) |
  | [alicloud_oss_bucket_objects](https://www.terraform.io/docs/providers/alicloud/d/oss_bucket_objects.html) | [alicloud_oss_buckets](https://www.terraform.io/docs/providers/alicloud/d/oss_buckets.html) |
- | [alicloud_cr_namespaces](https://www.terraform.io/docs/providers/alicloud/d/cr_namespaces.html) | [alicloud_cr_repos](https://www.terraform.io/docs/providers/alicloud/d/cr_namespaces.html) |
+ | [alicloud_cr_namespaces](https://www.terraform.io/docs/providers/alicloud/d/cr_namespaces.html) | [alicloud_cr_repos](https://www.terraform.io/docs/providers/alicloud/d/cr_repos.html) |
  | [alicloud_cs_kubernetes_clusters](https://www.terraform.io/docs/providers/alicloud/d/cs_kubernetes_clusters.html) | [alicloud_cs_managed_kubernetes_clusters](https://www.terraform.io/docs/providers/alicloud/d/cs_managed_kubernetes_clusters.html) |
  | [alicloud_fc_functions](https://www.terraform.io/docs/providers/alicloud/d/fc_functions.html) | [alicloud_fc_services](https://www.terraform.io/docs/providers/alicloud/d/fc_services.html) |
  | [alicloud_fc_triggers](https://www.terraform.io/docs/providers/alicloud/d/fc_triggers.html) | [alicloud_db_instances](https://www.terraform.io/docs/providers/alicloud/d/db_instances.html) |
@@ -39,4 +39,6 @@
  | [alicloud_nas_access_rules](https://www.terraform.io/docs/providers/alicloud/d/nas_access_rules.html) | [alicloud_nas_file_systems](https://www.terraform.io/docs/providers/alicloud/d/nas_file_systems.html) |
  | [alicloud_nas_mount_targets](https://www.terraform.io/docs/providers/alicloud/d/nas_mount_targets.html) | [alicloud_cas_certificates](https://www.terraform.io/docs/providers/alicloud/d/cas_certificates.html) |
  | [alicloud_actiontrails](https://www.terraform.io/docs/providers/alicloud/d/actiontrails.html) | [alicloud_common_bandwidth_packages](https://www.terraform.io/docs/providers/alicloud/d/common_bandwidth_packages.html) |
- | [alicloud_route_tables](https://www.terraform.io/docs/providers/alicloud/d/route_tables.html)
+ | [alicloud_route_tables](https://www.terraform.io/docs/providers/alicloud/d/route_tables.html) | [alicloud_route_entries](https://www.terraform.io/docs/providers/alicloud/d/route_entries.html) |
+ | [alicloud_nat_gateways](https://www.terraform.io/docs/providers/alicloud/d/nat_gateways.html) | [alicloud_snat_entries](https://www.terraform.io/docs/providers/alicloud/d/snat_entries.html) |
+ | [alicloud_forward_entries](https://www.terraform.io/docs/providers/alicloud/d/forward_entries.html)
