@@ -19,4 +19,4 @@
  | [MNS  Resources](alicloud_mns__resources) | [Api Gateway Resources](alicloud_api_gateway_resources) |
  | [Datahub Service Resources](alicloud_datahub_service_resources) | [Elasticsearch Resources](alicloud_elasticsearch_resources) |
  | [NAS Resources](alicloud_nas_resources) | [Actiontrail Resources](alicloud_actiontrail_resources) |
- | [Cas Certificates](alicloud_cas_certificates)
+ | [Cas Certificates](alicloud_cas_certificates) | [BGP-Line Anti-DDoS Pro Resources](alicloud_bgp-line_anti-ddos_pro_resources) |
