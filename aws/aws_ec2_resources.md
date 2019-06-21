@@ -5,6 +5,7 @@
 | --- | --- |
  | [aws_ami](https://www.terraform.io/docs/providers/aws/r/ami.html) | [aws_ami_copy](https://www.terraform.io/docs/providers/aws/r/ami_copy.html) |
  | [aws_ami_from_instance](https://www.terraform.io/docs/providers/aws/r/ami_from_instance.html) | [aws_ami_launch_permission](https://www.terraform.io/docs/providers/aws/r/ami_launch_permission.html) |
+ | [aws_ebs_default_kms_key](https://www.terraform.io/docs/providers/aws/r/ebs_default_kms_key.html) | [aws_ebs_encryption_by_default](https://www.terraform.io/docs/providers/aws/r/ebs_encryption_by_default.html) |
  | [aws_ebs_snapshot](https://www.terraform.io/docs/providers/aws/r/ebs_snapshot.html) | [aws_ebs_snapshot_copy](https://www.terraform.io/docs/providers/aws/r/ebs_snapshot_copy.html) |
  | [aws_ebs_volume](https://www.terraform.io/docs/providers/aws/r/ebs_volume.html) | [aws_ec2_capacity_reservation](https://www.terraform.io/docs/providers/aws/r/ec2_capacity_reservation.html) |
  | [aws_ec2_client_vpn_endpoint](https://www.terraform.io/docs/providers/aws/r/ec2_client_vpn_endpoint.html) | [aws_ec2_client_vpn_network_association](https://www.terraform.io/docs/providers/aws/r/ec2_client_vpn_network_association.html) |
