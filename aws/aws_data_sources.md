@@ -21,6 +21,7 @@
  | [aws_db_cluster_snapshot](https://www.terraform.io/docs/providers/aws/d/db_cluster_snapshot.html) | [aws_db_event_categories](https://www.terraform.io/docs/providers/aws/d/db_event_categories.html) |
  | [aws_db_instance](https://www.terraform.io/docs/providers/aws/d/db_instance.html) | [aws_db_snapshot](https://www.terraform.io/docs/providers/aws/d/db_snapshot.html) |
  | [aws_dx_gateway](https://www.terraform.io/docs/providers/aws/d/dx_gateway.html) | [aws_dynamodb_table](https://www.terraform.io/docs/providers/aws/d/dynamodb_table.html) |
+ | [aws_ebs_default_kms_key](https://www.terraform.io/docs/providers/aws/d/ebs_default_kms_key.html) | [aws_ebs_encryption_by_default](https://www.terraform.io/docs/providers/aws/d/ebs_encryption_by_default.html) |
  | [aws_ebs_snapshot](https://www.terraform.io/docs/providers/aws/d/ebs_snapshot.html) | [aws_ebs_snapshot_ids](https://www.terraform.io/docs/providers/aws/d/ebs_snapshot_ids.html) |
  | [aws_ebs_volume](https://www.terraform.io/docs/providers/aws/d/ebs_volume.html) | [aws_ec2_transit_gateway](https://www.terraform.io/docs/providers/aws/d/ec2_transit_gateway.html) |
  | [aws_ec2_transit_gateway_dx_gateway_attachment](https://www.terraform.io/docs/providers/aws/d/ec2_transit_gateway_dx_gateway_attachment.html) | [aws_ec2_transit_gateway_route_table](https://www.terraform.io/docs/providers/aws/d/ec2_transit_gateway_route_table.html) |
