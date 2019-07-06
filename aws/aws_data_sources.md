@@ -62,6 +62,7 @@
  | [aws_s3_bucket](https://www.terraform.io/docs/providers/aws/d/s3_bucket.html) | [aws_s3_bucket_object](https://www.terraform.io/docs/providers/aws/d/s3_bucket_object.html) |
  | [aws_secretsmanager_secret](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret.html) | [aws_secretsmanager_secret_version](https://www.terraform.io/docs/providers/aws/d/secretsmanager_secret_version.html) |
  | [aws_security_group](https://www.terraform.io/docs/providers/aws/d/security_group.html) | [aws_security_groups](https://www.terraform.io/docs/providers/aws/d/security_groups.html) |
+ | [aws_servicequotas_service](https://www.terraform.io/docs/providers/aws/d/servicequotas_service.html) | [aws_servicequotas_service_quota](https://www.terraform.io/docs/providers/aws/d/servicequotas_service_quota.html) |
  | [aws_sns_topic](https://www.terraform.io/docs/providers/aws/d/sns_topic.html) | [aws_sqs_queue](https://www.terraform.io/docs/providers/aws/d/sqs_queue.html) |
  | [aws_ssm_document](https://www.terraform.io/docs/providers/aws/d/ssm_document.html) | [aws_ssm_parameter](https://www.terraform.io/docs/providers/aws/d/ssm_parameter.html) |
  | [aws_storagegateway_local_disk](https://www.terraform.io/docs/providers/aws/d/storagegateway_local_disk.html) | [aws_subnet](https://www.terraform.io/docs/providers/aws/d/subnet.html) |
