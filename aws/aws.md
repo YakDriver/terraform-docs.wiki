@@ -18,11 +18,12 @@
  | [CodePipeline Resources](aws_codepipeline_resources) | [Cognito Resources](aws_cognito_resources) |
  | [Config Resources](aws_config_resources) | [Cost and Usage Report Resources](aws_cost_and_usage_report_resources) |
  | [Data Lifecycle Manager (DLM) Resources](aws_data_lifecycle_manager_(dlm)_resources) | [Database Migration Service (DMS) Resources](aws_database_migration_service_(dms)_resources) |
- | [DataSync Resources](aws_datasync_resources) | [Device Farm Resources](aws_device_farm_resources) |
- | [Directory Service Resources](aws_directory_service_resources) | [Direct Connect Resources](aws_direct_connect_resources) |
- | [DynamoDB Resources](aws_dynamodb_resources) | [DynamoDB Accelerator (DAX) Resources](aws_dynamodb_accelerator_(dax)_resources) |
- | [DocumentDB Resources](aws_documentdb_resources) | [**EC2 Resources**](aws_ec2_resources) |
- | [ECR Resources](aws_ecr_resources) | [ECS Resources](aws_ecs_resources) |
- | [EFS Resources](aws_efs_resources) | [EKS Resources](aws_eks_resources) |
- | [ElastiCache Resources](aws_elasticache_resources) | [Elastic Beanstalk Resources](aws_elastic_beanstalk_resources) |
- | [Elastic Load Balancing (ELB Classic) Resources](aws_elastic_load_balancing_(elb_classic)_resources) | [Elastic Load Balancing v2 (ALB/NLB) Resources](aws_elastic_load_balancing_v2_(alb/nlb)_resources) |
+ | [DataPipeline Resources](aws_datapipeline_resources) | [DataSync Resources](aws_datasync_resources) |
+ | [Device Farm Resources](aws_device_farm_resources) | [Directory Service Resources](aws_directory_service_resources) |
+ | [Direct Connect Resources](aws_direct_connect_resources) | [DynamoDB Resources](aws_dynamodb_resources) |
+ | [DynamoDB Accelerator (DAX) Resources](aws_dynamodb_accelerator_(dax)_resources) | [DocumentDB Resources](aws_documentdb_resources) |
+ | [**EC2 Resources**](aws_ec2_resources) | [ECR Resources](aws_ecr_resources) |
+ | [ECS Resources](aws_ecs_resources) | [EFS Resources](aws_efs_resources) |
+ | [EKS Resources](aws_eks_resources) | [ElastiCache Resources](aws_elasticache_resources) |
+ | [Elastic Beanstalk Resources](aws_elastic_beanstalk_resources) | [Elastic Load Balancing (ELB Classic) Resources](aws_elastic_load_balancing_(elb_classic)_resources) |
+ | [Elastic Load Balancing v2 (ALB/NLB) Resources](aws_elastic_load_balancing_v2_(alb/nlb)_resources)
