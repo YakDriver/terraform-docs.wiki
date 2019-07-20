@@ -71,4 +71,6 @@
  | [aws_vpc_dhcp_options](https://www.terraform.io/docs/providers/aws/d/vpc_dhcp_options.html) | [aws_vpc_endpoint](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint.html) |
  | [aws_vpc_endpoint_service](https://www.terraform.io/docs/providers/aws/d/vpc_endpoint_service.html) | [aws_vpc_peering_connection](https://www.terraform.io/docs/providers/aws/d/vpc_peering_connection.html) |
  | [aws_vpcs](https://www.terraform.io/docs/providers/aws/d/vpcs.html) | [aws_vpn_gateway](https://www.terraform.io/docs/providers/aws/d/vpn_gateway.html) |
+ | [aws_vpn_gateway](https://www.terraform.io/docs/providers/aws/d/waf_rule.html) | [aws_waf_web_acl](https://www.terraform.io/docs/providers/aws/d/waf_web_acl.html) |
+ | [aws_wafregional_rule](https://www.terraform.io/docs/providers/aws/d/wafregional_rule.html) | [aws_wafregional_web_acl](https://www.terraform.io/docs/providers/aws/d/wafregional_web_acl.html) |
  | [aws_workspaces_bundle](https://www.terraform.io/docs/providers/aws/d/workspaces_bundle.html)
