@@ -4,26 +4,26 @@
 
 | | |
 | --- | --- |
- | [Guides](aws_guides) | [**Data Sources**](aws_data_sources) |
- | [ACM Resources](aws_acm_resources) | [ACM PCA Resources](aws_acm_pca_resources) |
- | [API Gateway Resources](aws_api_gateway_resources) | [Application Autoscaling Resources](aws_application_autoscaling_resources) |
- | [AppMesh Resources](aws_appmesh_resources) | [AppSync Resources](aws_appsync_resources) |
- | [Athena Resources](aws_athena_resources) | [Autoscaling Resources](aws_autoscaling_resources) |
- | [Backup Resources](aws_backup_resources) | [Batch Resources](aws_batch_resources) |
- | [Budgets Resources](aws_budgets_resources) | [Cloud9 Resources](aws_cloud9_resources) |
- | [CloudFormation Resources](aws_cloudformation_resources) | [CloudFront Resources](aws_cloudfront_resources) |
- | [CloudHSM v2 Resources](aws_cloudhsm_v2_resources) | [CloudTrail Resources](aws_cloudtrail_resources) |
- | [CloudWatch Resources](aws_cloudwatch_resources) | [CodeBuild Resources](aws_codebuild_resources) |
- | [CodeCommit Resources](aws_codecommit_resources) | [CodeDeploy Resources](aws_codedeploy_resources) |
- | [CodePipeline Resources](aws_codepipeline_resources) | [Cognito Resources](aws_cognito_resources) |
- | [Config Resources](aws_config_resources) | [Cost and Usage Report Resources](aws_cost_and_usage_report_resources) |
- | [Data Lifecycle Manager (DLM) Resources](aws_data_lifecycle_manager_(dlm)_resources) | [Database Migration Service (DMS) Resources](aws_database_migration_service_(dms)_resources) |
- | [DataPipeline Resources](aws_datapipeline_resources) | [DataSync Resources](aws_datasync_resources) |
- | [Device Farm Resources](aws_device_farm_resources) | [Directory Service Resources](aws_directory_service_resources) |
- | [Direct Connect Resources](aws_direct_connect_resources) | [DynamoDB Resources](aws_dynamodb_resources) |
- | [DynamoDB Accelerator (DAX) Resources](aws_dynamodb_accelerator_(dax)_resources) | [DocumentDB Resources](aws_documentdb_resources) |
- | [**EC2 Resources**](aws_ec2_resources) | [ECR Resources](aws_ecr_resources) |
- | [ECS Resources](aws_ecs_resources) | [EFS Resources](aws_efs_resources) |
- | [EKS Resources](aws_eks_resources) | [ElastiCache Resources](aws_elasticache_resources) |
- | [Elastic Beanstalk Resources](aws_elastic_beanstalk_resources) | [Elastic Load Balancing (ELB Classic) Resources](aws_elastic_load_balancing_(elb_classic)_resources) |
- | [Elastic Load Balancing v2 (ALB/NLB) Resources](aws_elastic_load_balancing_v2_(alb/nlb)_resources)
+ | [Guides](aws_guides) | [Provider Data Sources](aws_provider_data_sources) |
+ | [ACM](aws_acm) | [ACM PCA](aws_acm_pca) |
+ | [API Gateway](aws_api_gateway) | [Application Autoscaling](aws_application_autoscaling) |
+ | [AppMesh](aws_appmesh) | [AppSync](aws_appsync) |
+ | [Athena](aws_athena) | [Autoscaling](aws_autoscaling) |
+ | [Backup](aws_backup) | [Batch](aws_batch) |
+ | [Budgets](aws_budgets) | [Cloud9](aws_cloud9) |
+ | [CloudFormation](aws_cloudformation) | [CloudFront](aws_cloudfront) |
+ | [CloudHSM v2](aws_cloudhsm_v2) | [CloudTrail](aws_cloudtrail) |
+ | [CloudWatch](aws_cloudwatch) | [CodeBuild](aws_codebuild) |
+ | [CodeCommit](aws_codecommit) | [CodeDeploy](aws_codedeploy) |
+ | [CodePipeline](aws_codepipeline) | [Cognito](aws_cognito) |
+ | [Config](aws_config) | [Cost and Usage Report](aws_cost_and_usage_report) |
+ | [Data Lifecycle Manager (DLM)](aws_data_lifecycle_manager_(dlm)) | [Database Migration Service (DMS)](aws_database_migration_service_(dms)) |
+ | [DataPipeline](aws_datapipeline) | [DataSync](aws_datasync) |
+ | [Device Farm](aws_device_farm) | [Directory Service](aws_directory_service) |
+ | [Direct Connect](aws_direct_connect) | [DynamoDB](aws_dynamodb) |
+ | [DynamoDB Accelerator (DAX)](aws_dynamodb_accelerator_(dax)) | [DocumentDB](aws_documentdb) |
+ | [EC2](aws_ec2) | [ECR](aws_ecr) |
+ | [ECS](aws_ecs) | [EFS](aws_efs) |
+ | [EKS](aws_eks) | [ElastiCache](aws_elasticache) |
+ | [Elastic Beanstalk](aws_elastic_beanstalk) | [Elastic Load Balancing (ELB Classic)](aws_elastic_load_balancing_(elb_classic)) |
+ | [Elastic Load Balancing v2 (ALB/NLB)](aws_elastic_load_balancing_v2_(alb/nlb))
